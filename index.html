@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>MeliQuest | بازیِ شناخت</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#0b1020;--panel:#131b31;--panel2:#19243e;--line:#293653;--text:#f4f7ff;--muted:#a8b4cf;--a:#7c9cff;--b:#a78bfa;--mint:#62e6c2;--pink:#ff8fba;--yellow:#ffd477;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#263768 0,transparent 34%),radial-gradient(ellipse at 95% 15%,#38245f 0,transparent 28%),var(--bg);color:var(--text);font-family:Vazirmatn,system-ui,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1120px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.35rem}.logo{width:46px;height:46px;border-radius:16px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;font-size:1.45rem;box-shadow:0 8px 25px #718cff55}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--muted);font-size:.82rem}.hero{padding:42px 28px;border:1px solid #ffffff19;border-radius:28px;background:linear-gradient(120deg,#1c2b50dd,#282044dd);box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;left:5%;top:5%;font-size:7rem;color:#ffffff0b}.eyebrow{color:var(--mint);font-weight:800;font-size:.86rem}.hero h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.25;margin:10px 0}.hero p{color:#c6d0e7;max-width:650px;line-height:2}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.btn{padding:12px 19px;border-radius:14px;font-weight:800;transition:.18s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(110deg,var(--a),var(--b));color:#10162b}.secondary{background:#ffffff12;color:var(--text);border:1px solid #ffffff24}.mint{background:var(--mint);color:#08241f}.tabs{display:flex;gap:8px;overflow:auto;padding:22px 0 14px}.tab{white-space:nowrap;padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:#111a2e;color:var(--muted);font-weight:700}.tab.active{background:#26365c;color:white;border-color:#637fc9}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0 24px}.tile,.panel,.stat{background:linear-gradient(160deg,#17223b,#11192c);border:1px solid var(--line);border-radius:20px;padding:20px}.tile .ico{font-size:1.7rem}.tile h3{margin:9px 0 5px}.tile p,.muted{color:var(--muted);line-height:1.8;font-size:.92rem}.section{display:none}.section.active{display:block}.panel{margin:14px 0}.panel h2{margin:0 0 12px}.field{display:flex;flex-direction:column;gap:7px;margin:13px 0}.field label{font-weight:700;font-size:.92rem}.field input,.field textarea,.field select{background:#0d1528;color:var(--text);border:1px solid #344363;border-radius:12px;padding:12px;outline:none;width:100%}.field textarea{min-height:80px;resize:vertical}.field input:focus,.field textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px #7c9cff22}.qcard{border:1px solid var(--line);background:#101a30;border-radius:17px;padding:16px;margin:14px 0}.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}.option{display:flex;gap:9px;align-items:center;padding:11px;border:1px solid #344363;border-radius:12px;background:#121d34;cursor:pointer}.option:has(input:checked){border-color:var(--mint);background:#14342f}.option input{accent-color:var(--mint)}.small{font-size:.82rem;color:var(--muted)}.danger{color:#ff9baa;background:#ff668a16;border:1px solid #7b3448;border-radius:10px;padding:7px 10px}.success{color:var(--mint)}.suggestions{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:12px 0}.suggestion{background:#111d34;color:var(--text);border:1px solid #344363;border-radius:13px;padding:12px;text-align:right;line-height:1.7}.suggestion:hover{border-color:var(--mint);background:#17302f}.suggestion span{display:block;color:var(--muted);font-size:.78rem}.notice{padding:13px 15px;border-radius:13px;background:#25304c;color:#cbd7f2;border:1px solid #3b4b70;line-height:1.8;margin:12px 0}.result{font-size:2.5rem;font-weight:900;color:var(--mint)}.bar{height:10px;border-radius:20px;background:#28334c;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--mint),var(--a));width:0}.list{display:grid;gap:9px}.rowitem{display:flex;justify-content:space-between;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#101a30}.footer{text-align:center;color:#8390ad;padding:28px 8px 14px;font-size:.85rem}.footer strong{color:#d9e2ff}.hidden{display:none!important}.badge{display:inline-block;background:#29375a;color:#cbd8ff;padding:4px 9px;border-radius:999px;font-size:.75rem}.progress{display:flex;justify-content:space-between;color:var(--muted);font-size:.86rem;margin:10px 0}.answerBtn{width:100%;text-align:right;background:#111d34;color:var(--text);border:1px solid #344363;border-radius:13px;padding:13px;margin:6px 0}.answerBtn.selected{border-color:var(--mint);background:#15352f}.answerBtn:disabled{cursor:default}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#e8fff8;color:#08241f;padding:11px 18px;border-radius:99px;font-weight:800;box-shadow:var(--shadow);z-index:5}
+
+.certificate{border:2px solid #d5bd79;border-radius:20px;padding:24px;text-align:center;background:linear-gradient(145deg,#fff9e8,#f2e6c6);color:#29314a;margin-top:16px}
+.certificate h2{color:#785a19;margin:5px}.certificate .medal{font-size:2.6rem}.certificate .certname{font-size:1.6rem;font-weight:900;margin:10px}.certificate p{color:#5d5a50}
+@media print{body{background:white!important;color:#111!important}.wrap>*:not(main),main>*:not(#join),#join>.panel{display:none!important}#playArea .panel{background:white!important;border:0!important;color:#111!important}.certificate{display:block!important;break-inside:avoid}.certificate *{color:#222!important}.certificate button{display:none!important}}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.hero{padding:30px 20px}.wrap{padding:14px}.options{grid-template-columns:1fr}.top{align-items:flex-start}.pill{font-size:.72rem}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.brand{font-size:1.1rem}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">✦</div><div>MeliQuest <span class="small">/ بازیِ شناخت</span></div></div><div class="pill">🎮 بازی بساز، به چالش بکش، کشف کن</div></header>
+<main id="home">
+<section class="hero"><div class="eyebrow">یک بازی کوچک، کلی کشف تازه</div><h1>فکر می‌کنی چقدر<br>همدیگه رو می‌شناسین؟</h1><p>آزمون‌های سرگرم‌کننده بساز، لینک‌شون رو بفرست و ببین دوستات چقدر درست حدس می‌زنن. از سلیقه و علایق تا اطلاعات عمومی و چالش‌های گروهی!</p><div class="actions"><button class="btn primary" onclick="showTab('create')">＋ ساخت آزمون جدید</button><button class="btn secondary" onclick="showTab('join')">🔗 شرکت در آزمون</button></div></section>
+<div class="grid"><article class="tile"><div class="ico">🧩</div><h3>سؤال‌های دلخواه</h3><p>هر موضوعی که دوست داری، با گزینه‌های خودت بساز.</p></article><article class="tile"><div class="ico">🚀</div><h3>اشتراک‌گذاری آسان</h3><p>لینک آزمون را کپی کن و برای دوستانت بفرست.</p></article><article class="tile"><div class="ico">🏆</div><h3>نتیجه فوری</h3><p>درصد پاسخ‌های درست و مرور جواب‌ها را ببین.</p></article></div>
+<nav class="tabs"><button class="tab active" data-tab="create" onclick="showTab('create')">✨ ساخت آزمون</button><button class="tab" data-tab="join" onclick="showTab('join')">🎯 شرکت در آزمون</button><button class="tab" data-tab="guide" onclick="showTab('guide')">💡 راهنما</button><button class="tab" data-tab="about" onclick="showTab('about')">ℹ️ درباره</button></nav>
+<section id="create" class="section active"><div class="panel"><h2>کارگاه ساخت آزمون</h2><p class="muted">موضوع و سؤال‌ها را بنویس. برای هر سؤال، گزینه درست را مشخص کن.</p>
+<div class="field"><label>عنوان آزمون</label><input id="quizTitle" maxlength="70" placeholder="مثلاً چقدر منو می‌شناسی؟"></div>
+<div class="field"><label>توضیح کوتاه (اختیاری)</label><textarea id="quizDesc" maxlength="180" placeholder="یه توضیح کوتاه برای شرکت‌کننده‌ها..."></textarea></div>
+<div class="field"><label>نام سازنده آزمون (اختیاری)</label><input id="quizAuthor" maxlength="35" placeholder="مثلاً گروه دوستان"></div>
+<div class="panel" style="background:#101a30;margin-top:18px">
+<h3>💡 بانک سؤال‌های پیشنهادی</h3>
+<p class="muted">اگر ایده‌ای نداری، یکی از سؤال‌های آماده را انتخاب کن. متن سؤال به آزمونت اضافه می‌شود و فقط کافی است گزینه‌ها و پاسخ درست را خودت وارد کنی.</p>
+<div class="field"><label>دسته‌بندی</label><select id="suggestCategory" onchange="renderSuggestions()"><option value="all">همه پیشنهادها</option><option value="fun">سرگرمی و سلیقه</option><option value="friend">دوستی و شناخت</option><option value="habits">عادت‌ها و روزمرگی</option><option value="dreams">رویاها و علایق</option><option value="group">چالش گروهی</option></select></div>
+<div id="suggestions" class="suggestions"></div>
+</div>
+<div id="questions"></div><div class="actions"><button class="btn secondary" onclick="addQuestion()">＋ افزودن سؤال</button><button class="btn secondary" onclick="previewMyQuiz()">👀 خودم آزمون رو امتحان کنم</button><button class="btn primary" onclick="makeQuiz()">ساخت لینک آزمون ✨</button></div><div id="createResult"></div></div></section>
+<section id="join" class="section"><div class="panel"><h2>ورود به چالش</h2><p class="muted">اگر لینک آزمون را داری، آن را اینجا باز کن. معمولاً با باز کردن مستقیم لینک، آزمون خودکار نمایش داده می‌شود.</p><div class="field"><label>لینک آزمون</label><input id="joinUrl" placeholder="https://..."></div><button class="btn primary" onclick="openPastedLink()">باز کردن آزمون</button><div id="joinMsg"></div></div><div id="playArea"></div></section>
+<section id="guide" class="section"><div class="panel"><h2>چطور بازی کنیم؟</h2><div class="list"><div class="rowitem"><span>۱. آزمونت را بساز</span><span>✍️</span></div><div class="rowitem"><span>۲. لینک را کپی و ارسال کن</span><span>🔗</span></div><div class="rowitem"><span>۳. دوستت لینک را باز و پاسخ‌ها را انتخاب می‌کند</span><span>🎯</span></div><div class="rowitem"><span>۴. نتیجه و پاسخ‌های درست را می‌بیند</span><span>🏆</span></div></div></div></section>
+<section id="about" class="section"><div class="panel"><h2>درباره MeliQuest</h2><p class="muted">MeliQuest یک فضای سرگرمی برای ساخت چالش‌های شناخت و آزمون‌های دوستانه است. اینجا قرار نیست اطلاعات شخصی کسی نمایش داده شود؛ هر سازنده فقط چیزهایی را که خودش می‌خواهد در آزمونش می‌نویسد.</p><div class="notice">ساخته‌شده در <strong>استودیوی کوئست‌لند</strong> ✦</div><p class="small">نسخه آزمایشی مستقل • مناسب موبایل و دسکتاپ</p></div></section>
+</main><div id="toast" class="toast hidden"></div>
+<footer class="footer">MeliQuest ✦ <strong>ساخته‌شده در استودیوی کوئست‌لند</strong><br>با احترام به حریم خصوصی و حال خوب جمعی</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);let qCount=0,activeQuiz=null,answers=[];
+function showToast(t){let x=$('toast');x.textContent=t;x.classList.remove('hidden');setTimeout(()=>x.classList.add('hidden'),2400)}
+function showTab(id){document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));$(id).classList.add('active');window.scrollTo({top:document.querySelector('.tabs').offsetTop-8,behavior:'smooth'})}
+const suggestionBank=[
+{c:'fun',q:'اگر یک روز کاملاً آزاد داشته باشم، ترجیح می‌دهم چه کار کنم؟'},
+{c:'fun',q:'کدام خوراکی را بیشتر از همه دوست دارم؟'},
+{c:'fun',q:'کدام ژانر فیلم یا سریال را بیشتر می‌پسندم؟'},
+{c:'fun',q:'برای تفریح کدام گزینه را انتخاب می‌کنم؟'},
+{c:'fun',q:'کدام فصل سال را بیشتر دوست دارم؟'},
+{c:'fun',q:'اگر قرار باشد یک حیوان خانگی انتخاب کنم، کدام را انتخاب می‌کنم؟'},
+{c:'friend',q:'در یک جمع دوستانه معمولاً چه نقشی دارم؟'},
+{c:'friend',q:'وقتی دوستم ناراحت است، معمولاً چه واکنشی نشان می‌دهم؟'},
+{c:'friend',q:'کدام ویژگی را در دوستی بیشتر از همه ارزشمند می‌دانم؟'},
+{c:'friend',q:'برای خوشحال کردن من کدام کار بیشتر جواب می‌دهد؟'},
+{c:'friend',q:'در تصمیم‌گیری بیشتر به چه چیزی تکیه می‌کنم؟'},
+{c:'habits',q:'صبح‌ها معمولاً کدام کار را زودتر انجام می‌دهم؟'},
+{c:'habits',q:'برای تمرکز کردن چه محیطی را ترجیح می‌دهم؟'},
+{c:'habits',q:'وقتی وقت آزاد دارم، بیشتر سراغ چه کاری می‌روم؟'},
+{c:'habits',q:'کدام وسیله را تقریباً همیشه همراهم دارم؟'},
+{c:'dreams',q:'دوست دارم در آینده کدام مهارت را یاد بگیرم؟'},
+{c:'dreams',q:'کدام مقصد سفر بیشتر برایم جذاب است؟'},
+{c:'dreams',q:'اگر بتوانم در یک زمینه متخصص شوم، کدام را انتخاب می‌کنم؟'},
+{c:'dreams',q:'کدام تجربه تازه را دوست دارم امتحان کنم؟'},
+{c:'group',q:'اگر گروه ما یک تیم بود، اسمش چه می‌توانست باشد؟'},
+{c:'group',q:'کدام‌یک از ما احتمالاً زودتر برای یک سفر ناگهانی آماده می‌شود؟'},
+{c:'group',q:'بهترین فعالیت برای یک دورهمی گروهی چیست؟'},
+{c:'group',q:'اگر قرار باشد یک قانون بامزه برای گروه بگذاریم، چه باشد؟'}
+];
+suggestionBank.push(
+{c:'fun',q:'اگر بخواهم یک غذای جدید امتحان کنم، چه چیزی انتخاب می‌کنم؟'},
+{c:'fun',q:'کدام سبک موسیقی بیشتر به سلیقه‌ام نزدیک است؟'},
+{c:'fun',q:'اگر قرار باشد یک فیلم را دوباره ببینم، چه ژانری انتخاب می‌کنم؟'},
+{c:'fun',q:'کدام نوشیدنی را بیشتر می‌پسندم؟'},
+{c:'fun',q:'کدام بازی را برای دورهمی انتخاب می‌کنم؟'},
+{c:'friend',q:'چه چیزی سریع‌تر از همه می‌تواند حالم را بهتر کند؟'},
+{c:'friend',q:'در یک گفت‌وگو بیشتر دوست دارم شنونده باشم یا صحبت کنم؟'},
+{c:'friend',q:'کدام ویژگی باعث می‌شود به کسی اعتماد کنم؟'},
+{c:'friend',q:'اگر بین دو انتخاب سخت بمانم، معمولاً چه کمکی می‌خواهم؟'},
+{c:'habits',q:'برای یادآوری کارها از چه روشی استفاده می‌کنم؟'},
+{c:'habits',q:'کدام کار را معمولاً به آخر موکول می‌کنم؟'},
+{c:'habits',q:'موقع انجام کار مهم، سکوت را ترجیح می‌دهم یا موسیقی؟'},
+{c:'habits',q:'کدام وسیله بیشتر از همه وقتم را می‌گیرد؟'},
+{c:'dreams',q:'اگر یک ماه فرصت یادگیری داشته باشم، چه چیزی یاد می‌گیرم؟'},
+{c:'dreams',q:'دوست دارم در چه نوع مکانی زندگی یا کار کنم؟'},
+{c:'dreams',q:'کدام پروژه خلاقانه را دوست دارم انجام بدهم؟'},
+{c:'dreams',q:'اگر یک فرصت ویژه داشته باشم، کدام تجربه را انتخاب می‌کنم؟'},
+{c:'group',q:'برای مسابقه گروهی، کدام موضوع از همه جذاب‌تر است؟'},
+{c:'group',q:'اگر گروه ما یک شعار داشته باشد، چه حال‌وهوایی دارد؟'},
+{c:'group',q:'در سفر گروهی، کدام مسئولیت را برمی‌دارم؟'}
+);
+function renderSuggestions(){let cat=$('suggestCategory')?.value||'all';let items=suggestionBank.filter(x=>cat==='all'||x.c===cat);$('suggestions').innerHTML=items.map((x,i)=>`<button class="suggestion" onclick="useSuggestion(${suggestionBank.indexOf(x)})">＋ ${esc(x.q)}<span>افزودن به آزمون</span></button>`).join('')}
+function useSuggestion(i){let item=suggestionBank[i];let box=addQuestion();if(!box)return;box.querySelector('.qt').value=item.q;box.scrollIntoView({behavior:'smooth',block:'center'});showToast('سؤال پیشنهادی اضافه شد؛ حالا گزینه‌ها را پیشنهاد بگیر یا خودت بنویس!')}
+function renumberQuestions(){let cards=[...$('questions').querySelectorAll('.qcard')];cards.forEach((b,i)=>{b.dataset.num=i+1;b.querySelector('.qhead strong').textContent='سؤال '+(i+1);let del=b.querySelector('.danger');del.setAttribute('onclick',`removeQuestionCard(this)`)});qCount=cards.length}
+function buildQuestionCard(data){let box=document.createElement('div');box.className='qcard';box.innerHTML=`<div class="qhead"><strong></strong><button class="danger" onclick="removeQuestionCard(this)">حذف</button></div><div class="field"><label>متن سؤال</label><input class="qt" maxlength="180" placeholder="سؤالت را اینجا بنویس..."></div><div class="options">${[0,1,2,3].map((v)=>`<div class="field"><label>گزینه ${v+1}</label><input class="qo" maxlength="100" placeholder="متن گزینه"></div>`).join('')}</div><div class="field"><label>پاسخ درست</label><select class="qc"><option value="0">گزینه ۱</option><option value="1">گزینه ۲</option><option value="2">گزینه ۳</option><option value="3">گزینه ۴</option></select></div><div class="actions"><button type="button" class="btn secondary" onclick="suggestOptions(this)">💡 پیشنهاد گزینه‌ها</button></div><p class="small optionHint">پیشنهادها را می‌توانی ویرایش کنی.</p>`;$('questions').appendChild(box);if(data){box.querySelector('.qt').value=data.q;box.querySelectorAll('.qo').forEach((e,i)=>e.value=data.a[i]||'');box.querySelector('.qc').value=data.c}renumberQuestions();return box}
+function addQuestion(data){if($('questions').querySelectorAll('.qcard').length>=25){showToast('حداکثر ۲۵ سؤال می‌توانی بسازی.');return}return buildQuestionCard(data)}
+function removeQuestionCard(btn){btn.closest('.qcard').remove();renumberQuestions()}
+function removeQuestion(n){let cards=[...$('questions').querySelectorAll('.qcard')];if(cards[n-1]){cards[n-1].remove();renumberQuestions()}}
+function suggestOptions(btn){
+  const card=btn.closest('.qcard');
+  const q=card.querySelector('.qt').value.trim().toLowerCase();
+  const rules=[
+    [/ماه تولد|ماه به دنیا|تولد/,['فروردین','اردیبهشت','خرداد','تیر']],
+    [/گوشی|موبایل|تلفن همراه/,['سامسونگ','آیفون','شیائومی','هواوی']],
+    [/رنگ/,['آبی','بنفش','سبز','قرمز']],
+    [/شغل|حرفه|آینده.*کار|کار.*آینده/,['پزشک','مهندس','معلم','برنامه‌نویس']],
+    [/غذا|خوراک|خوراکی|غذای|ناهار|شام/,['پیتزا','پاستا','کباب','غذای سنتی']],
+    [/نوشیدنی|نوشیدن/,['چای','قهوه','آبمیوه','شکلات داغ']],
+    [/فیلم|سریال|ژانر/,['کمدی','اکشن','معمایی','علمی‌تخیلی']],
+    [/موسیقی|آهنگ|سبک موسیقی/,['پاپ','راک','کلاسیک','سنتی']],
+    [/کتاب|مطالعه|رمان/,['رمان','علمی','تاریخی','فانتزی']],
+    [/حیوان|حیوان خانگی|پت/,['گربه','سگ','پرنده','ماهی']],
+    [/فصل سال|کدام فصل|فصل مورد/,['بهار','تابستان','پاییز','زمستان']],
+    [/سفر|مقصد|مسافرت/,['جنگل','ساحل','کوهستان','شهر تاریخی']],
+    [/ورزش|فعالیت ورزشی/,['فوتبال','والیبال','شنا','بسکتبال']],
+    [/رشته تحصیلی|رشته دانشگاه|رشته مورد علاقه/,['پزشکی','مهندسی','هنر','علوم پایه']],
+    [/ساز|موسیقی.*ساز/,['پیانو','ویولن','گیتار','دف']],
+    [/کفش/,['کتانی','بوت','کفش رسمی','صندل']],
+    [/لباس|استایل|پوشش/,['اسپرت','رسمی','کژوال','مینیمال']],
+    [/زمان|ساعت|صبح|ظهر|عصر|شب/,['صبح','ظهر','عصر','شب']],
+    [/رسانه اجتماعی|شبکه اجتماعی|اپلیکیشن/,['اینستاگرام','تلگرام','واتساپ','پینترست']],
+    [/بازی|گیم/,['فکری','ماجراجویی','ورزشی','معمایی']],
+    [/تفریح|اوقات فراغت|وقت آزاد/,['تماشای فیلم','بازی','مطالعه','پیاده‌روی']],
+    [/تمرکز|درس خواندن|مطالعه کردن/,['سکوت کامل','موسیقی ملایم','کتابخانه','محیط گروهی']],
+    [/دوستی|دوست|اعتماد/,['صداقت','وفاداری','همدلی','شوخ‌طبعی']],
+    [/نقش.*جمع|جمع دوستانه/,['شروع‌کننده گفت‌وگو','شنونده خوب','طنزپرداز جمع','برنامه‌ریز']],
+    [/هدیه/,['کتاب','وسیله کاربردی','هدیه دست‌ساز','تجربه یا بلیت']],
+    [/رنگ.*اتاق|اتاق/,['آبی روشن','سفید','سبز ملایم','یاسی']],
+    [/شعار|اسم.*تیم|اسم.*گروه/,['تیم بی‌رقیب','ماجراجویان','چهارنفره‌های طلایی','نسل بعدی قهرمان‌ها']],
+    [/مسئولیت.*سفر|سفر گروهی/,['برنامه‌ریز مسیر','مسئول خوراکی‌ها','عکاس گروه','هماهنگ‌کننده']],
+    [/قانون.*گروه/,['همه سر وقت','هرکس خوراکی بیاورد','موسیقی با رأی‌گیری','عکس یادگاری اجباری']]
+  ];
+  const match=rules.find(([pattern])=>pattern.test(q));
+  if(!q){showToast('اول متن سؤال را بنویس تا گزینه‌های مرتبط پیشنهاد بدهم.');return}
+  if(!match){
+    card.querySelector('.optionHint').textContent='برای این سؤال پیشنهاد مطمئنی ندارم؛ بهتر است گزینه‌ها را خودت متناسب با موضوع بنویسی تا گزینه نامربوط وارد آزمون نشود.';
+    showToast('برای این موضوع گزینه آماده ندارم؛ گزینه نامرتبط پیشنهاد نمی‌دهم.');
+    return;
+  }
+  const chosen=match[1];
+  card.querySelectorAll('.qo').forEach((e,i)=>{if(!e.value.trim())e.value=chosen[i]});
+  card.querySelector('.optionHint').textContent='این گزینه‌ها بر اساس موضوع سؤال پیشنهاد شده‌اند؛ می‌توانی ویرایششان کنی و پاسخ درست را مشخص کنی.';
+  showToast('چهار گزینه مرتبط پیشنهاد شدند!');
+}
+function collectQuiz(){let title=$('quizTitle').value.trim();let qs=[...$('questions').querySelectorAll('.qcard')].map(b=>({q:b.querySelector('.qt').value.trim(),a:[...b.querySelectorAll('.qo')].map(x=>x.value.trim()),c:+b.querySelector('.qc').value}));if(!title){showToast('اول برای آزمونت یک عنوان بنویس.');return null}if(!qs.length||qs.some(q=>!q.q||q.a.some(a=>!a))){showToast('متن سؤال‌ها و چهار گزینه هرکدام را کامل کن.');return null}return {v:1,t:title,d:$('quizDesc').value.trim(),by:$('quizAuthor').value.trim(),q:qs}}
+function encodeQuiz(quiz){return btoa(unescape(encodeURIComponent(JSON.stringify(quiz))))}
+function makeQuiz(){let quiz=collectQuiz();if(!quiz)return;let encoded=encodeQuiz(quiz);let base=location.href.split('#')[0];let link=base+'#quiz='+encoded;let out=$('createResult');out.innerHTML=`<div class="notice"><strong class="success">آزمونت آماده شد! 🎉</strong><br>لینک را کپی کن و برای دوستانت بفرست:<div class="field"><input id="generatedLink" readonly></div><button class="btn mint" onclick="copyLink()">کپی لینک 🔗</button><button class="btn secondary" onclick="previewMyQuiz()">پیش‌نمایش و شرکت در آزمون</button></div>`;$('generatedLink').value=link;out.scrollIntoView({behavior:'smooth',block:'center'})}
+function previewMyQuiz(){let quiz=collectQuiz();if(!quiz)return;activeQuiz=quiz;showTab('join');renderQuiz();$('playArea').scrollIntoView({behavior:'smooth',block:'start'})}
+async function copyLink(){let v=$('generatedLink').value;try{await navigator.clipboard.writeText(v);showToast('لینک کپی شد!')}catch(e){$('generatedLink').select();document.execCommand('copy');showToast('اگر کپی نشد، لینک را دستی انتخاب و کپی کن.')}}
+function decodeQuiz(s){try{return JSON.parse(decodeURIComponent(escape(atob(s))))}catch(e){return null}}
+function loadHash(){if(!location.hash.startsWith('#quiz='))return;let q=decodeQuiz(location.hash.slice(6));if(!q||!Array.isArray(q.q))return;activeQuiz=q;showTab('join');renderQuiz()}
+function renderQuiz(){let p=$('playArea');answers=Array(activeQuiz.q.length).fill(-1);p.innerHTML=`<div class="panel"><span class="badge">آزمون ${activeQuiz.q.length} سؤالی</span><h2>${esc(activeQuiz.t)}</h2><p class="muted">${esc(activeQuiz.d||'آماده‌ای؟ شروع کنیم!')} ${activeQuiz.by?' · سازنده: '+esc(activeQuiz.by):''}</p><div id="quizQuestions"></div><button class="btn primary" onclick="submitQuiz()">ثبت پاسخ‌ها و دیدن نتیجه</button><div id="quizResult"></div></div>`;let q=$('quizQuestions');activeQuiz.q.forEach((item,i)=>{let b=document.createElement('div');b.className='qcard';b.innerHTML=`<div class="progress"><strong>سؤال ${i+1} از ${activeQuiz.q.length}</strong><span>${Math.round((i+1)/activeQuiz.q.length*100)}٪</span></div><h3>${esc(item.q)}</h3>${item.a.map((a,j)=>`<button class="answerBtn" data-i="${i}" data-j="${j}" onclick="choose(${i},${j},this)">${['الف','ب','ج','د'][j]}) ${esc(a)}</button>`).join('')}`;q.appendChild(b)})}
+function choose(i,j,el){answers[i]=j;el.parentElement.querySelectorAll('.answerBtn').forEach(b=>b.classList.remove('selected'));el.classList.add('selected')}
+function submitQuiz(){if(answers.some(x=>x<0)){showToast('هنوز به همه سؤال‌ها جواب ندادی!');return}let correct=0;activeQuiz.q.forEach((q,i)=>{if(answers[i]===q.c)correct++});let pct=Math.round(correct/activeQuiz.q.length*100);let rank=pct===100?'افسانه‌ای':pct>=85?'استاد شناخت':pct>=70?'کارآگاه حرفه‌ای':pct>=50?'شناخت‌جوی پرتلاش':'تازه‌وارد دنیای شناخت';let medal=pct===100?'🏆':pct>=85?'🥇':pct>=70?'🥈':pct>=50?'🥉':'🎖️';let r=$('quizResult');r.innerHTML=`<div class="panel"><div class="result">${pct}٪</div><h3>${correct} پاسخ درست از ${activeQuiz.q.length}</h3><div class="bar"><span style="width:${pct}%"></span></div><p class="muted">${pct===100?'فوق‌العاده! همه را درست جواب دادی. 🎉':pct>=70?'آفرین! خیلی خوب شناختی. ✨':pct>=40?'بد نبود، ولی جا برای شناخت بیشتر هست!':'این یکی غافلگیرت کرد! دوباره امتحان کن. 🌱'}</p><div class="certificate" id="certificate"><div class="medal">${medal}</div><div class="small">گواهی افتخار MeliQuest</div><h2>${esc(rank)}</h2><div class="certname">${esc(activeQuiz.t)}</div><p>این گواهی به پاس شرکت در چالش و کسب امتیاز</p><div class="result">${pct}٪</div><p>صادر شده برای شرکت‌کننده‌ی پرتلاش</p><p>✨ MeliQuest · ساخته‌شده در استودیوی کوئست‌لند</p></div><div class="actions"><button class="btn mint" onclick="printCertificate()">🖨️ چاپ / ذخیره گواهی</button><button class="btn secondary" onclick="retakeQuiz()">🔁 شرکت دوباره</button></div><h3>مرور پاسخ‌ها</h3>${activeQuiz.q.map((q,i)=>`<div class="rowitem"><span>${esc(q.q)}<br><span class="small">پاسخ درست: ${esc(q.a[q.c])}</span></span><strong class="${answers[i]===q.c?'success':''}">${answers[i]===q.c?'✓':'×'}</strong></div>`).join('')}</div>`;r.scrollIntoView({behavior:'smooth',block:'center'})}
+function printCertificate(){window.print()}
+function retakeQuiz(){renderQuiz();$('playArea').scrollIntoView({behavior:'smooth',block:'start'})}
+function openPastedLink(){let v=$('joinUrl').value.trim();let hash='';let pos=v.indexOf('#quiz=');if(pos>=0)hash=v.slice(pos+6).split(/[&\s]/)[0];else if(v.startsWith('#quiz='))hash=v.slice(6);if(!hash){$('joinMsg').innerHTML='<div class="notice">لینک آزمون معتبر نیست. لینک کامل آزمون را وارد کن.</div>';return}let q=decodeQuiz(hash);if(!q||!Array.isArray(q.q)||!q.q.length){$('joinMsg').innerHTML='<div class="notice">این لینک قابل خواندن نیست؛ دوباره لینک آزمون را کپی کن.</div>';return}activeQuiz=q;$('joinMsg').innerHTML='<div class="notice success">آزمون با موفقیت باز شد! 🎉</div>';renderQuiz();$('playArea').scrollIntoView({behavior:'smooth',block:'start'})}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+renderSuggestions();loadHash();
+</script></body></html>
